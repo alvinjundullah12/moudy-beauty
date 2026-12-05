@@ -1,0 +1,6 @@
+{
+  "name": "Moudi Beauty — Sistem Booking & Pelayanan Kecantikan",
+  "description": "Sistem Informasi Booking Real-Time & Pelayanan Nail Art dan Eyelash Moudi Beauty di Ciracas, Jakarta Timur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
